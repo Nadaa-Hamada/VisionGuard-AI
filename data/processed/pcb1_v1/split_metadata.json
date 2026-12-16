@@ -1,0 +1,39 @@
+{
+    "dataset": "VisA",
+    "subset": "pcb1",
+    "version": "v1",
+    "license": "CC BY 4.0",
+    "official_protocol": "2cls_highshot.csv",
+    "random_seed": 42,
+    "validation_group_fraction": 0.2,
+    "official_test_preserved": true,
+    "class_mapping": {
+        "normal": 0,
+        "defective": 1
+    },
+    "duplicate_screening": {
+        "exact_duplicates": 0,
+        "dhash_threshold": 4,
+        "pixel_difference_threshold": 0.025,
+        "suspicious_pairs": 2,
+        "identified_groups_preserved": true,
+        "physical_board_ids_available": false
+    },
+    "partition_counts": {
+        "train": {
+            "total": 530,
+            "normal": 482,
+            "defective": 48
+        },
+        "validation": {
+            "total": 132,
+            "normal": 120,
+            "defective": 12
+        },
+        "test": {
+            "total": 442,
+            "normal": 402,
+            "defective": 40
+        }
+    }
+}
