@@ -1,0 +1,107 @@
+{
+    "model_name": "PartialResNet18",
+    "model_version": "pcb1_resnet18_partial_v1",
+    "status": "validation_frozen",
+    "dataset": "VisA",
+    "subset": "pcb1",
+    "split_version": "pcb1_v1",
+    "split_sha256": {
+        "train.csv": "14cf81c78edfce3215f5015109c2e368ef3b367027c3128bbf013f6fbb4bcc8c",
+        "validation.csv": "6edcce1677e4d910ec3ab7b8c2244a0bfb7fa16529c969b43f4efa48ad271ba6",
+        "test.csv": "6e4724e3167d260ac47645e6053a7f487b17f52c0d8b9f624cbe6da4c612b1fa"
+    },
+    "class_mapping": {
+        "normal": 0,
+        "defective": 1
+    },
+    "preprocessing": {
+        "input_size": 512,
+        "color_mode": "RGB",
+        "orientation_standardization": true,
+        "orientation_reference": "pcb1/Data/Images/Normal/0619.JPG",
+        "orientation_template_file": "pcb_orientation_templates.npz",
+        "resize_method": "letterbox",
+        "interpolation": "bilinear",
+        "padding_color": [
+            0,
+            0,
+            0
+        ],
+        "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "architecture": {
+        "backbone": "ResNet18",
+        "pretrained_weights": "IMAGENET1K_V1",
+        "trainable_layers": [
+            "backbone.layer4",
+            "classifier"
+        ],
+        "backbone_batchnorm_frozen": true,
+        "total_parameters": 11177538,
+        "trainable_parameters": 8394754
+    },
+    "training": {
+        "seed": 42,
+        "batch_size": 16,
+        "epochs": 30,
+        "best_epoch": 12,
+        "optimizer": "AdamW",
+        "backbone_learning_rate": 0.0001,
+        "classifier_learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "augmentation": false,
+        "loss": "Weighted Cross Entropy",
+        "class_weights": [
+            0.5497925281524658,
+            5.520833492279053
+        ],
+        "checkpoint_selection": "Validation Average Precision"
+    },
+    "decision": {
+        "score_type": "Defective-class softmax score",
+        "primary_threshold": 0.00792345218360424,
+        "zero_missed_defect_threshold": 0.00792345218360424,
+        "rule": "Defective if score >= threshold",
+        "false_negative_cost": 5,
+        "false_positive_cost": 1
+    },
+    "validation_metrics_default": {
+        "loss": 0.5798149628897784,
+        "accuracy": 0.9621212121212122,
+        "balanced_accuracy": 0.7916666666666667,
+        "precision": 1.0,
+        "defect_recall": 0.5833333333333334,
+        "f1": 0.7368421052631579,
+        "auroc": 0.9895833333333334,
+        "average_precision": 0.9293150806308702,
+        "pr_auc": 0.9271303071999667,
+        "false_accept_rate": 0.4166666666666667,
+        "false_reject_rate": 0.0
+    },
+    "validation_metrics_optimized": {
+        "Threshold": 0.00792345218360424,
+        "Accuracy": 0.946969696969697,
+        "Balanced Accuracy": 0.9708333333333333,
+        "Precision": 0.631578947368421,
+        "Defect Recall": 1.0,
+        "F1 Score": 0.7741935483870968,
+        "False Accept Rate": 0.0,
+        "False Reject Rate": 0.058333333333333334,
+        "TN": 113.0,
+        "FP": 7.0,
+        "FN": 0.0,
+        "TP": 12.0,
+        "Cost": 7.0
+    },
+    "orientation_consistency": 1.0,
+    "test_evaluated": false
+}

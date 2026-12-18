@@ -147,13 +147,13 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Dependencies will be added as the implementation progresses.
+These dependencies cover Phase 1. See [CPU setup and model access](docs/model_setup.md) for installation and verification.
 
 ## 9. Project Status
 
-**Current Stage:** Initial Repository Setup and Project Planning.
+**Current Stage:** Phase 1 PCB1 baseline handoff.
 
-Implementation and experimentation will follow the project development roadmap.
+See the [Phase 1 handoff](docs/phase1_handoff.md) and [validation report](reports/phase1/README.md). The independent test partition remains reserved.
 
 ## 10. Repository
 
