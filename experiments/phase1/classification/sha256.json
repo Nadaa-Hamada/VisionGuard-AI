@@ -1,0 +1,15 @@
+{
+  "validation.csv": "6edcce1677e4d910ec3ab7b8c2244a0bfb7fa16529c969b43f4efa48ad271ba6",
+  "best_model.pt": "4a8cde5b64225aa08ca7a761aed0a0d1f7414bd4e4aca2b6e4442268cf0008b5",
+  "model_config.json": "140471bf67fda307f72144fda4c84e2b6c9eb2e87d1464f818b17290d17c6c57",
+  "pcb_orientation_templates.npz": "6937390ab6b61db84f86b784107f534f9c6ef003a6e052c9f4a5f7bd663722d6",
+  "validation_predictions.csv": "6004523b0b981fe64a487da7e36410326cad0cf7c3933f4096ac7965b85bfdb7",
+  "training_config.json": "617caff58c18fb37f9723fac07e5b4948ca4c66e0e4ae87ca87247861e97e468",
+  "training_history.csv": "d7fda431ff836e449f8c3053eca9bee2fb97eb4617e13a172571f538bb68b5e4",
+  "threshold_results.csv": "05358e4299fcbd1ca120509f29296657528743b842342724ae450f4658779d04",
+  "operating_comparison.csv": "66dc9f49e0216a94d30003491777b4a13a90711ccf9ec8e30480728531f08f65",
+  "orientation_robustness.csv": "cb2e21b9296311d26c0f0f9ab7d8e276ba38c234f2e60fc8df17da56e9319489",
+  "classifier.py": "ccba69c7ffde2d87f9780a38481d5b490738bc9c471d97571033507b42cbf19d",
+  "verified_predictions.csv": "af0776e8adf70e1ce73440f22f6aab6c1c588116a6e0460431589d3c6580b9dd",
+  "metrics.json": "5a64b3a48fb8e771d7ae28ffccb71aa6137c287921ab78e0de2b590eeea9e6cf"
+}

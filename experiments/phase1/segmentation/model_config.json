@@ -1,0 +1,40 @@
+{
+  "version": "pcb1_unet_balanced_v1",
+  "architecture": "LightweightUNet",
+  "best_epoch": 15,
+  "input": "RGB, standardized orientation, 512 square letterbox",
+  "orientation_margin": 0.05,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "valid_rows_half_open": [
+    61,
+    451
+  ],
+  "output": "390x512 mask in standardized orientation",
+  "activation": "sigmoid",
+  "threshold": 0.2,
+  "minimum_component_pixels": 30,
+  "connectivity": 8,
+  "area_rule": "keep each component with area >= 30",
+  "validation_metrics": {
+    "dice": 0.6054285464696708,
+    "iou": 0.5113578715363531,
+    "precision": 0.6775280898876405,
+    "recall": 0.5656660412757973,
+    "false_masks": 10,
+    "localized": 10,
+    "missed": 2
+  },
+  "validation_images": 132,
+  "defective_images": 12,
+  "test_evaluated": false,
+  "intended_use": "Localization only. Empty masks do not establish that a board is normal."
+}

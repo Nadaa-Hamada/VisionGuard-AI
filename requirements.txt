@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+Pillow
+opencv-python-headless
+pandas
+scikit-learn
+scikit-image
+matplotlib
+scipy
+tqdm
+joblib

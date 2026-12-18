@@ -1,0 +1,5 @@
+model,threshold,filter,min_pixels,dice,iou,pixel_precision,pixel_recall,normal_false_masks
+Original,0.75,none,1,0.458217,0.357325,0.0996,0.4763,90
+Balanced,0.20,none,1,0.598773,0.503540,0.573488,0.569184,55
+Balanced,0.20,whole,30,0.598773,0.503540,0.633681,0.569184,13
+Balanced,0.20,component,30,0.605429,0.511358,0.677528,0.565666,10

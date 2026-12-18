@@ -1,0 +1,15 @@
+{
+  "best_model.pt": "0f345e6ead0fb38aa98344442e401954733899278e11af127103fc2a35e836af",
+  "comparison.csv": "b541044acc7e63224a8cc319d23b011b80a52e6ac01b4ee17956a579edf774e7",
+  "experiment_comparison.csv": "7e0ab978f07ee50bd20a9b4389810d223bddd470e59ecd2798afe570ec1b2f44",
+  "model_config.json": "42fef1108e618bbb747555414bd13eedeaae1d78ce8bd2be61b77bf4ec0c50a5",
+  "pcb_orientation_templates.npz": "6937390ab6b61db84f86b784107f534f9c6ef003a6e052c9f4a5f7bd663722d6",
+  "per_board.csv": "5256947ce4235a7a83692990cdae0a2811a09d088de48d72ed85dfe9ec8a16b7",
+  "sweep.csv": "b9969050ad2e693deab471c097ff8750cefc7d7ed6af0cb1696002502c0a5613",
+  "threshold_results.csv": "ff7e1edf8d5ad1716cb99f0ce8eff69a67caa4a010b241e57a0d5dd1363d8aa3",
+  "training_config.json": "2fcf3f4ac78f22b95972389b6254c1413d3168f8031e4f49faeac00e045372aa",
+  "training_history.csv": "a40c2c64d8120b18df2ea0845a666121c066ae6f341d832f9e735b793b6a9371",
+  "unet.py": "dd9bf2eefe4f208f1be4983c029874748d008a6361d9796a8e3c1f8d51c975a8",
+  "validation.csv": "6edcce1677e4d910ec3ab7b8c2244a0bfb7fa16529c969b43f4efa48ad271ba6",
+  "verification.json": "fe5a972ddfb0189a8f857909528024f756cde252d41a631ff2b6b00667ac3cf3"
+}
