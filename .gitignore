@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# VisionGuard AI - Local model artifacts
+/checkpoints/
+/evidence/
+
+# Raw and synthetic datasets
+/data/raw/*
+!/data/raw/.gitkeep
+/data/synthetic/*
+!/data/synthetic/.gitkeep
+
+# Trained models and large artifacts
+*.pt
+*.pth
+*.joblib
+*.npz
+*.zip
