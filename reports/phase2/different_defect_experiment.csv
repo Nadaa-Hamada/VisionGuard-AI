@@ -1,0 +1,5 @@
+patch,category,coverage,orientation,x,y,matching_score,inside_mask_mae,outside_mask_max
+patch_0079.png,Tiny,0.231934,180,630,704,0.75943,23.887152,0.0
+patch_0082.png,Small,0.37384,180,515,434,0.602227,50.752182,0.0
+patch_0119.png,Medium,5.760193,180,720,545,0.84706,58.719359,0.0
+patch_0115.png,Large,9.767151,0,497,362,0.894286,86.381859,0.0

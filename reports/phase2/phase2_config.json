@@ -1,0 +1,29 @@
+{
+    "phase": 2,
+    "dataset": "VisA PCB1",
+    "split_version": "pcb1_v1",
+    "gan_generator_epoch": 20,
+    "gan_discriminator_epoch": 20,
+    "generated_candidates": 8,
+    "pilot_accepted": 2,
+    "borderline": 4,
+    "rejected": 2,
+    "architecture": "PartialResNet18",
+    "input_size": 512,
+    "epochs": 12,
+    "batch_size": 16,
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "optimizer_updates_per_run": 408,
+    "selected_arm": "G1",
+    "selected_seed": 123,
+    "selected_epoch": 8,
+    "selected_validation_AP": 0.911925982514218,
+    "selected_threshold": 0.0036713579,
+    "test_evaluated": false,
+    "deploy_gan_augmentation": false,
+    "phase1_baseline_changed": false
+}

@@ -1,0 +1,5 @@
+source_image,mask,orientation,coordinates,matching_score,inside_mask_mae,outside_mask_max
+pcb1/Data/Images/Normal/0153.JPG,patch_0025.png,180,"(426, 522)",0.549938,28.232105,0.0
+pcb1/Data/Images/Normal/0882.JPG,patch_0025.png,180,"(959, 520)",0.521757,59.661932,0.0
+pcb1/Data/Images/Normal/0827.JPG,patch_0025.png,0,"(400, 538)",0.774846,29.082163,0.0
+pcb1/Data/Images/Normal/0585.JPG,patch_0025.png,180,"(437, 543)",0.578037,36.210013,0.0

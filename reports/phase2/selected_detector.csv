@@ -1,0 +1,2 @@
+arm,seed,best_epoch,accuracy,balanced_accuracy,AP,AUROC,normal_precision,normal_recall,normal_f1,defect_precision,defect_recall,defect_f1,TN,FP,FN,TP,training_seconds,optimizer_updates
+G1,123,8,0.9545454545454546,0.75,0.911925982514218,0.9902777777777778,0.9523809523809523,1.0,0.975609756097561,1.0,0.5,0.6666666666666666,120,0,6,6,23.46549916267395,408
