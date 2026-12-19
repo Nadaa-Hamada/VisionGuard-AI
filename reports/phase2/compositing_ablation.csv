@@ -1,0 +1,5 @@
+patch,category,old_coverage,new_coverage,outside_mask_max
+patch_0079.png,Tiny,0.231934,0.057983,0.0
+patch_0082.png,Small,0.37384,0.1297,0.0
+patch_0119.png,Medium,5.760193,2.697754,0.0
+patch_0115.png,Large,9.767151,6.330872,0.0
