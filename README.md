@@ -155,6 +155,10 @@ These dependencies cover Phase 1. See [CPU setup and model access](docs/model_se
 
 See the [Phase 1 handoff](docs/phase1_handoff.md) and [validation report](reports/phase1/README.md). The independent test partition remains reserved.
 
+**Current Stage:** Phase 2 GAN handoff.
+
+See the [Phase 1 handoff](docs/phase2_handoff.md) and [validation report](reports/phase2/Phase2_Report.md). The independent test partition remains reserved.
+
 ## 10. Repository
 
 GitHub: https://github.com/Nadaa-Hamada/VisionGuard-AI
