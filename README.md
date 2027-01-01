@@ -159,6 +159,13 @@ See the [Phase 1 handoff](docs/phase1_handoff.md) and [validation report](report
 
 See the [Phase 2 handoff](docs/phase2_handoff.md) and [validation report](reports/phase2/Phase2_Report.md). The independent test partition remains reserved.
 
+**Current Stage:** Phase 3 & 4 Adversarial Attack & Defense handoff.
+
+See the [Phase 3 handoff](docs/phase3_handoff.md) and [validation report](reports/phase3/Phase3_Report.md). The independent test partition remains reserved.
+
+
+Done Phase 1 , 2 , 3 , 4 .
+
 ## 10. Repository
 
 GitHub: https://github.com/Nadaa-Hamada/VisionGuard-AI
