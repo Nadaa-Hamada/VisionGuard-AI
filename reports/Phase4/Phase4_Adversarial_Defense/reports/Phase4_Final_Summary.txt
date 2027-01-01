@@ -1,0 +1,67 @@
+VISIONGUARD AI - PHASE 4
+ADVERSARIAL DEFENSE EVALUATION
+============================================================
+
+Defense method: Mixed Adversarial Training
+Starting model: Phase 1 Original Classifier
+Training attacks: FGSM and PGD
+Training epsilon: 0.001
+Training epochs: 10
+Best checkpoint epoch: 10
+Original threshold: 0.00792345
+Defended threshold: 0.12178642
+
+TEST SET
+------------------------------------------------------------
+Total samples: 442
+Normal samples: 402
+Defective samples: 40
+
+CLEAN PERFORMANCE
+------------------------------------------------------------
+           Model  Accuracy  Balanced Accuracy  Precision  Defect Recall       F1  ROC-AUC  Average Precision  TN  FP  FN  TP
+Phase 1 Defended  0.972851           0.973818   0.780000          0.975 0.866667 0.996269           0.963727 391  11   1  39
+Phase 1 Original  0.947964           0.960137   0.639344          0.975 0.772277 0.995025           0.964633 380  22   1  39
+
+ADVERSARIAL EVALUATION
+------------------------------------------------------------
+           Model Attack  Epsilon  Accuracy  Balanced Accuracy  Defect Recall       F1      ASR
+Phase 1 Defended  Clean    0.000  0.972851           0.973818          0.975 0.866667 0.000000
+Phase 1 Defended   FGSM    0.001  0.771493           0.728047          0.675 0.348387 0.206977
+Phase 1 Defended   FGSM    0.002  0.472851           0.473818          0.475 0.140221 0.513953
+Phase 1 Defended   FGSM    0.003  0.174208           0.230846          0.300 0.061697 0.820930
+Phase 1 Defended   FGSM    0.005  0.013575           0.063744          0.125 0.022422 0.986047
+Phase 1 Defended   FGSM    0.010  0.004525           0.025000          0.050 0.009009 0.995349
+Phase 1 Defended   FGSM    0.020  0.004525           0.025000          0.050 0.009009 0.995349
+Phase 1 Defended    PGD    0.001  0.674208           0.629540          0.575 0.242105 0.306977
+Phase 1 Defended    PGD    0.002  0.076923           0.154851          0.250 0.046729 0.920930
+Phase 1 Defended    PGD    0.003  0.004525           0.025000          0.050 0.009009 0.995349
+Phase 1 Defended    PGD    0.005  0.002262           0.012500          0.025 0.004515 0.997674
+Phase 1 Defended    PGD    0.010  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original  Clean    0.000  0.947964           0.960137          0.975 0.772277 0.000000
+Phase 1 Original   FGSM    0.001  0.226244           0.326990          0.450 0.095238 0.761337
+Phase 1 Original   FGSM    0.002  0.011312           0.039988          0.075 0.013544 0.988067
+Phase 1 Original   FGSM    0.003  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original   FGSM    0.005  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original   FGSM    0.010  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original   FGSM    0.020  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original    PGD    0.001  0.056561           0.166169          0.300 0.054422 0.940334
+Phase 1 Original    PGD    0.002  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original    PGD    0.003  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original    PGD    0.005  0.000000           0.000000          0.000 0.000000 1.000000
+Phase 1 Original    PGD    0.010  0.000000           0.000000          0.000 0.000000 1.000000
+
+METHODOLOGY NOTES
+------------------------------------------------------------
+FGSM: one-step white-box attack.
+PGD: 10 iterations, alpha=0.0005, random start enabled.
+Evaluation epsilon is measured in raw pixel space.
+Both models were evaluated using their own white-box gradients.
+ASR measures the fraction of originally correct predictions that became incorrect under attack.
+Each model uses its own selected classification threshold.
+
+LIMITATIONS
+------------------------------------------------------------
+The defended checkpoint was selected using clean validation loss, not adversarial validation loss.
+The defense improves robustness but does not eliminate vulnerability to iterative PGD attacks.
+The validation threshold was selected using a relatively small number of defective validation samples.

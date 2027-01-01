@@ -1,0 +1,20 @@
+{
+  "method": "Mixed Adversarial Training",
+  "source_checkpoint": "/content/drive/MyDrive/VisionGuard_AI/pcb1_classifier_v1/best_model.pt",
+  "epsilon_fgsm": 0.001,
+  "epsilon_pgd": 0.001,
+  "alpha_pgd": 0.0002,
+  "pgd_iterations": 5,
+  "clean_ratio": 0.3333333333333333,
+  "fgsm_ratio": 0.3333333333333333,
+  "pgd_ratio": 0.3333333333333333,
+  "epochs": 10,
+  "batch_size": 8,
+  "backbone_lr": 0.0001,
+  "classifier_lr": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "selected_threshold": 0.12178642302751541,
+  "best_epoch": 10,
+  "threshold_selection": "Validation minimum cost: 5*FN + FP; ties resolved by higher defect recall, then accuracy"
+}
