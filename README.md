@@ -47,7 +47,21 @@ The project consists of four main phases:
 - Compare original and defended models.
 
 ### Optional Phase 5: Reinforcement Learning
-Explore intelligent inspection strategies using Reinforcement Learning.
+-Implemented a DQN agent for adaptive PCB inspection.
+
+-Reused the frozen defended CNN from Phase 4.
+
+-Divided each PCB image into a 3×3 grid (9 tiles).
+
+-Limited inspection to a maximum of 5 tiles per image.
+
+-Enabled the agent to choose between Inspect, PASS, FAIL, and REFER actions.
+
+-Designed a reward function to encourage accurate decisions and penalize false acceptance.
+
+-Compared DQN performance against Full-Image CNN, Random, Fixed, and Heuristic inspection strategies.
+
+-Evaluated defect detection performance and inspection cost.
 
 ## 4. Technology Stack
 
