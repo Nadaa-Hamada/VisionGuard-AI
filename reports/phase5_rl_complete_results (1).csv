@@ -1,6 +1,0 @@
-Policy,Defect Recall,False Accept Rate,Effective Detection,False Rejection Rate,Referral Rate,Avg Tiles,Defect PASS,Defect FAIL,Defect REFER,Normal FAIL,Estimated CNN Latency (ms)
-Full-Image CNN,0.925,0.075,0.925,0.1965,0.0,9.0,3,37,0,79,12.08
-Random Tiles,0.925,0.075,0.925,0.9378,0.0,2.13,3,37,0,377,11.6085
-Fixed Tiles,1.0,0.0,1.0,0.995,0.0,4.57,0,40,0,400,24.9065
-Heuristic Tiles,1.0,0.0,1.0,0.995,0.0,1.28,0,40,0,400,6.976
-DQN,0.975,0.025,0.975,0.2587,0.0,1.43,1,39,0,104,7.7935
